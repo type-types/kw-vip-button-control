@@ -1,0 +1,253 @@
+{
+  "units": "millimeters for signed clearance and contact displacement",
+  "measurement": "Signed geometric distance to the solid panel plate from each visible arm/finger geometry, sampled at initial time and after every physics step. A negative value is overlap. Contact with the movable target button is separate.",
+  "conditions": "Fresh seed 1000 and identical six initial arm angles for each command. Improved panel shape and control may both differ.",
+  "trials": [
+    {
+      "version": "before",
+      "floor": 3,
+      "seed": 1000,
+      "command": "3층 버튼 눌러줘",
+      "result": "pressed",
+      "success": true,
+      "sim_s": 4.165999999999763,
+      "peak_contact_mm": 11.190741620515128,
+      "min_panel_signed_distance_mm": -51.79576115673189,
+      "min_time_s": 3.445999999999842,
+      "nearest_geom": "geom#18",
+      "nearest_body": "link4",
+      "geometry_count": 11,
+      "physics_steps": 2083,
+      "initial_arm_rad": [
+        0.005132577114015051,
+        0.07246102164075954,
+        -0.06348698432132953,
+        -0.07122049378927708,
+        0.0069021661488126275,
+        -0.0741512927806107
+      ],
+      "button3_center_m": [
+        0.43,
+        -0.8049999999999999,
+        0.99
+      ],
+      "button3_axis": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "panel_half_size_m": [
+        0.145,
+        0.035,
+        0.2
+      ]
+    },
+    {
+      "version": "after",
+      "floor": 3,
+      "seed": 1000,
+      "command": "3층 버튼 눌러줘",
+      "result": "pressed",
+      "success": true,
+      "sim_s": 4.369999999999741,
+      "peak_contact_mm": 12.546287783200304,
+      "min_panel_signed_distance_mm": 31.678913079704387,
+      "min_time_s": 3.4619999999998403,
+      "nearest_geom": "finger_pad_right",
+      "nearest_body": "link8",
+      "geometry_count": 11,
+      "physics_steps": 2185,
+      "initial_arm_rad": [
+        0.005132577114015051,
+        0.07246102164075954,
+        -0.06348698432132953,
+        -0.07122049378927708,
+        0.0069021661488126275,
+        -0.0741512927806107
+      ],
+      "button3_center_m": [
+        0.43,
+        -0.8049999999999999,
+        0.99
+      ],
+      "button3_axis": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "panel_half_size_m": [
+        0.18,
+        0.035,
+        0.2
+      ],
+      "controller_min_plane_clearance_mm": 31.678913079704387,
+      "max_other_button_mm": 0.0,
+      "forbidden_contact": false,
+      "forbidden_pairs": []
+    },
+    {
+      "version": "before",
+      "floor": 4,
+      "seed": 1000,
+      "command": "4층 버튼 눌러줘",
+      "result": "reject",
+      "success": false,
+      "sim_s": 0.0,
+      "peak_contact_mm": 0.0,
+      "min_panel_signed_distance_mm": 447.594901041048,
+      "min_time_s": 0.0,
+      "nearest_geom": "geom#14",
+      "nearest_body": "base_link",
+      "geometry_count": 11,
+      "physics_steps": 0,
+      "initial_arm_rad": [
+        0.005132577114015051,
+        0.07246102164075954,
+        -0.06348698432132953,
+        -0.07122049378927708,
+        0.0069021661488126275,
+        -0.0741512927806107
+      ],
+      "button3_center_m": [
+        0.43,
+        -0.8049999999999999,
+        0.99
+      ],
+      "button3_axis": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "panel_half_size_m": [
+        0.145,
+        0.035,
+        0.2
+      ]
+    },
+    {
+      "version": "after",
+      "floor": 4,
+      "seed": 1000,
+      "command": "4층 버튼 눌러줘",
+      "result": "pressed",
+      "success": true,
+      "sim_s": 4.385999999999739,
+      "peak_contact_mm": 12.654712443216438,
+      "min_panel_signed_distance_mm": 31.81337096571857,
+      "min_time_s": 3.4759999999998388,
+      "nearest_geom": "finger_pad_right",
+      "nearest_body": "link8",
+      "geometry_count": 11,
+      "physics_steps": 2193,
+      "initial_arm_rad": [
+        0.005132577114015051,
+        0.07246102164075954,
+        -0.06348698432132953,
+        -0.07122049378927708,
+        0.0069021661488126275,
+        -0.0741512927806107
+      ],
+      "button3_center_m": [
+        0.43,
+        -0.8049999999999999,
+        0.99
+      ],
+      "button3_axis": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "panel_half_size_m": [
+        0.18,
+        0.035,
+        0.2
+      ],
+      "controller_min_plane_clearance_mm": 31.81337096571857,
+      "max_other_button_mm": 0.0,
+      "forbidden_contact": false,
+      "forbidden_pairs": []
+    },
+    {
+      "version": "before",
+      "floor": 5,
+      "seed": 1000,
+      "command": "5층 버튼 눌러줘",
+      "result": "reject",
+      "success": false,
+      "sim_s": 0.0,
+      "peak_contact_mm": 0.0,
+      "min_panel_signed_distance_mm": 447.594901041048,
+      "min_time_s": 0.0,
+      "nearest_geom": "geom#14",
+      "nearest_body": "base_link",
+      "geometry_count": 11,
+      "physics_steps": 0,
+      "initial_arm_rad": [
+        0.005132577114015051,
+        0.07246102164075954,
+        -0.06348698432132953,
+        -0.07122049378927708,
+        0.0069021661488126275,
+        -0.0741512927806107
+      ],
+      "button3_center_m": [
+        0.43,
+        -0.8049999999999999,
+        0.99
+      ],
+      "button3_axis": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "panel_half_size_m": [
+        0.145,
+        0.035,
+        0.2
+      ]
+    },
+    {
+      "version": "after",
+      "floor": 5,
+      "seed": 1000,
+      "command": "5층 버튼 눌러줘",
+      "result": "pressed",
+      "success": true,
+      "sim_s": 4.357999999999742,
+      "peak_contact_mm": 12.904195079666877,
+      "min_panel_signed_distance_mm": 31.24877381202362,
+      "min_time_s": 3.4519999999998414,
+      "nearest_geom": "finger_pad_right",
+      "nearest_body": "link8",
+      "geometry_count": 11,
+      "physics_steps": 2179,
+      "initial_arm_rad": [
+        0.005132577114015051,
+        0.07246102164075954,
+        -0.06348698432132953,
+        -0.07122049378927708,
+        0.0069021661488126275,
+        -0.0741512927806107
+      ],
+      "button3_center_m": [
+        0.43,
+        -0.8049999999999999,
+        0.99
+      ],
+      "button3_axis": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "panel_half_size_m": [
+        0.18,
+        0.035,
+        0.2
+      ],
+      "controller_min_plane_clearance_mm": 31.24877381202362,
+      "max_other_button_mm": 0.0,
+      "forbidden_contact": false,
+      "forbidden_pairs": []
+    }
+  ]
+}

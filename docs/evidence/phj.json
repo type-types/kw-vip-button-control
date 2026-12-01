@@ -1,0 +1,407 @@
+{
+  "source": "https://github.com/hyunjoonpark77-collab/PHJ-repo/tree/0f7aa1a13cfb75b4db901b78ecb6781558026a2a/git-vla",
+  "mujoco": "4.0.1",
+  "numpy": "2.4.6",
+  "seed": 0,
+  "runs": [
+    {
+      "argv": [
+        "run_elevator_v2.py",
+        "--floor",
+        "B2",
+        "--scenario",
+        "normal",
+        "--seed",
+        "0"
+      ],
+      "rows": [
+        {
+          "status": "locked",
+          "command": "B2층 버튼을 눌러줘",
+          "floor": "B2",
+          "contact": false,
+          "displacement_mm": 0.0,
+          "authorized": false,
+          "led": "red",
+          "elapsed_seconds": 0.0005472090051625855,
+          "attempt": 0,
+          "scenario": "normal",
+          "seed": 0,
+          "retry_enabled": true
+        },
+        {
+          "status": "authorized",
+          "command": "권한 버튼을 눌러줘",
+          "floor": null,
+          "contact": true,
+          "displacement_mm": 8.826632664988088,
+          "authorized": true,
+          "led": "green",
+          "elapsed_seconds": 0.12953712500166148,
+          "attempt": 1,
+          "scenario": "normal",
+          "seed": 0,
+          "retry_enabled": true
+        },
+        {
+          "status": "floor_pressed",
+          "command": "B2층 버튼을 눌러줘",
+          "floor": "B2",
+          "contact": true,
+          "displacement_mm": 8.5839955054468,
+          "authorized": true,
+          "led": "green",
+          "elapsed_seconds": 0.09867933299392462,
+          "attempt": 1,
+          "scenario": "normal",
+          "seed": 0,
+          "retry_enabled": true
+        }
+      ]
+    },
+    {
+      "argv": [
+        "run_elevator_v2.py",
+        "--floor",
+        "B1",
+        "--scenario",
+        "normal",
+        "--seed",
+        "0"
+      ],
+      "rows": [
+        {
+          "status": "locked",
+          "command": "B1층 버튼을 눌러줘",
+          "floor": "B1",
+          "contact": false,
+          "displacement_mm": 0.0,
+          "authorized": false,
+          "led": "red",
+          "elapsed_seconds": 0.00046112500422168523,
+          "attempt": 0,
+          "scenario": "normal",
+          "seed": 0,
+          "retry_enabled": true
+        },
+        {
+          "status": "authorized",
+          "command": "권한 버튼을 눌러줘",
+          "floor": null,
+          "contact": true,
+          "displacement_mm": 8.826632664988088,
+          "authorized": true,
+          "led": "green",
+          "elapsed_seconds": 0.12534124999365304,
+          "attempt": 1,
+          "scenario": "normal",
+          "seed": 0,
+          "retry_enabled": true
+        },
+        {
+          "status": "floor_pressed",
+          "command": "B1층 버튼을 눌러줘",
+          "floor": "B1",
+          "contact": true,
+          "displacement_mm": 8.374182877457901,
+          "authorized": true,
+          "led": "green",
+          "elapsed_seconds": 0.10221154200553428,
+          "attempt": 1,
+          "scenario": "normal",
+          "seed": 0,
+          "retry_enabled": true
+        }
+      ]
+    },
+    {
+      "argv": [
+        "run_elevator_v2.py",
+        "--floor",
+        "L",
+        "--scenario",
+        "normal",
+        "--seed",
+        "0"
+      ],
+      "rows": [
+        {
+          "status": "locked",
+          "command": "L층 버튼을 눌러줘",
+          "floor": "L",
+          "contact": false,
+          "displacement_mm": 0.0,
+          "authorized": false,
+          "led": "red",
+          "elapsed_seconds": 0.0004562499962048605,
+          "attempt": 0,
+          "scenario": "normal",
+          "seed": 0,
+          "retry_enabled": true
+        },
+        {
+          "status": "authorized",
+          "command": "권한 버튼을 눌러줘",
+          "floor": null,
+          "contact": true,
+          "displacement_mm": 8.826632664988088,
+          "authorized": true,
+          "led": "green",
+          "elapsed_seconds": 0.12597520899726078,
+          "attempt": 1,
+          "scenario": "normal",
+          "seed": 0,
+          "retry_enabled": true
+        },
+        {
+          "status": "floor_pressed",
+          "command": "L층 버튼을 눌러줘",
+          "floor": "L",
+          "contact": true,
+          "displacement_mm": 8.288306203704927,
+          "authorized": true,
+          "led": "green",
+          "elapsed_seconds": 0.12985691700305324,
+          "attempt": 1,
+          "scenario": "normal",
+          "seed": 0,
+          "retry_enabled": true
+        }
+      ]
+    },
+    {
+      "argv": [
+        "run_elevator_v2.py",
+        "--floor",
+        "1",
+        "--scenario",
+        "normal",
+        "--seed",
+        "0"
+      ],
+      "rows": [
+        {
+          "status": "locked",
+          "command": "1층 버튼을 눌러줘",
+          "floor": "1",
+          "contact": false,
+          "displacement_mm": 0.0,
+          "authorized": false,
+          "led": "red",
+          "elapsed_seconds": 0.0005535000018426217,
+          "attempt": 0,
+          "scenario": "normal",
+          "seed": 0,
+          "retry_enabled": true
+        },
+        {
+          "status": "authorized",
+          "command": "권한 버튼을 눌러줘",
+          "floor": null,
+          "contact": true,
+          "displacement_mm": 8.826632664988088,
+          "authorized": true,
+          "led": "green",
+          "elapsed_seconds": 0.12387370799842756,
+          "attempt": 1,
+          "scenario": "normal",
+          "seed": 0,
+          "retry_enabled": true
+        },
+        {
+          "status": "floor_pressed",
+          "command": "1층 버튼을 눌러줘",
+          "floor": "1",
+          "contact": true,
+          "displacement_mm": 8.473953389144372,
+          "authorized": true,
+          "led": "green",
+          "elapsed_seconds": 0.09923541700118221,
+          "attempt": 1,
+          "scenario": "normal",
+          "seed": 0,
+          "retry_enabled": true
+        }
+      ]
+    },
+    {
+      "argv": [
+        "run_elevator_v2.py",
+        "--floor",
+        "2",
+        "--scenario",
+        "normal",
+        "--seed",
+        "0"
+      ],
+      "rows": [
+        {
+          "status": "locked",
+          "command": "2층 버튼을 눌러줘",
+          "floor": "2",
+          "contact": false,
+          "displacement_mm": 0.0,
+          "authorized": false,
+          "led": "red",
+          "elapsed_seconds": 0.00046829200437059626,
+          "attempt": 0,
+          "scenario": "normal",
+          "seed": 0,
+          "retry_enabled": true
+        },
+        {
+          "status": "authorized",
+          "command": "권한 버튼을 눌러줘",
+          "floor": null,
+          "contact": true,
+          "displacement_mm": 8.826632664988088,
+          "authorized": true,
+          "led": "green",
+          "elapsed_seconds": 0.12601374999940163,
+          "attempt": 1,
+          "scenario": "normal",
+          "seed": 0,
+          "retry_enabled": true
+        },
+        {
+          "status": "floor_pressed",
+          "command": "2층 버튼을 눌러줘",
+          "floor": "2",
+          "contact": true,
+          "displacement_mm": 8.14115753706322,
+          "authorized": true,
+          "led": "green",
+          "elapsed_seconds": 0.1319947919982951,
+          "attempt": 1,
+          "scenario": "normal",
+          "seed": 0,
+          "retry_enabled": true
+        }
+      ]
+    },
+    {
+      "argv": [
+        "run_elevator_v2.py",
+        "--floor",
+        "3",
+        "--scenario",
+        "normal",
+        "--seed",
+        "0"
+      ],
+      "rows": [
+        {
+          "status": "locked",
+          "command": "3층 버튼을 눌러줘",
+          "floor": "3",
+          "contact": false,
+          "displacement_mm": 0.0,
+          "authorized": false,
+          "led": "red",
+          "elapsed_seconds": 0.000528208001924213,
+          "attempt": 0,
+          "scenario": "normal",
+          "seed": 0,
+          "retry_enabled": true
+        },
+        {
+          "status": "authorized",
+          "command": "권한 버튼을 눌러줘",
+          "floor": null,
+          "contact": true,
+          "displacement_mm": 8.826632664988088,
+          "authorized": true,
+          "led": "green",
+          "elapsed_seconds": 0.12497237500065239,
+          "attempt": 1,
+          "scenario": "normal",
+          "seed": 0,
+          "retry_enabled": true
+        },
+        {
+          "status": "floor_pressed",
+          "command": "3층 버튼을 눌러줘",
+          "floor": "3",
+          "contact": true,
+          "displacement_mm": 8.352368290167757,
+          "authorized": true,
+          "led": "green",
+          "elapsed_seconds": 0.1316557499958435,
+          "attempt": 1,
+          "scenario": "normal",
+          "seed": 0,
+          "retry_enabled": true
+        }
+      ]
+    },
+    {
+      "argv": [
+        "run_elevator_v2.py",
+        "--floor",
+        "3",
+        "--scenario",
+        "floor-low",
+        "--seed",
+        "0"
+      ],
+      "rows": [
+        {
+          "status": "locked",
+          "command": "3층 버튼을 눌러줘",
+          "floor": "3",
+          "contact": false,
+          "displacement_mm": 0.0,
+          "authorized": false,
+          "led": "red",
+          "elapsed_seconds": 0.00045270899863680825,
+          "attempt": 0,
+          "scenario": "floor-low",
+          "seed": 0,
+          "retry_enabled": true
+        },
+        {
+          "status": "authorized",
+          "command": "권한 버튼을 눌러줘",
+          "floor": null,
+          "contact": true,
+          "displacement_mm": 8.826632664988088,
+          "authorized": true,
+          "led": "green",
+          "elapsed_seconds": 0.12414837499818532,
+          "attempt": 1,
+          "scenario": "floor-low",
+          "seed": 0,
+          "retry_enabled": true
+        },
+        {
+          "status": "insufficient_travel",
+          "command": "3층 버튼을 눌러줘",
+          "floor": "3",
+          "contact": true,
+          "displacement_mm": 3.6490928028870617,
+          "authorized": true,
+          "led": "yellow",
+          "elapsed_seconds": 0.1529685839996091,
+          "attempt": 1,
+          "scenario": "floor-low",
+          "seed": 0,
+          "retry_enabled": true
+        },
+        {
+          "status": "floor_pressed",
+          "command": "3층 버튼을 눌러줘",
+          "floor": "3",
+          "contact": true,
+          "displacement_mm": 8.480575751449662,
+          "authorized": true,
+          "led": "green",
+          "elapsed_seconds": 0.25224004199844785,
+          "attempt": 2,
+          "scenario": "floor-low",
+          "seed": 0,
+          "retry_enabled": true
+        }
+      ]
+    }
+  ]
+}
